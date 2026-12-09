@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Живой собеседник — Мира</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="card profile">
+        <div class="avatar" id="avatar">🙂</div>
+        <h1 id="name">Мира</h1>
+        <p class="role" id="role"></p>
+        <div class="activity">
+          <span class="activity-icon">🕐</span>
+          <span id="activity"></span>
+        </div>
+        <div class="mood-row">
+          <span id="moodEmoji">🙂</span>
+          <span id="moodLabel"></span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Состояние</h2>
+        <div class="stat"><label>Доверие</label><div class="bar"><div class="bar-fill trust" id="trustBar"></div></div><span id="trustVal"></span></div>
+        <div class="stat"><label>Настроение</label><div class="bar"><div class="bar-fill mood" id="moodBar"></div></div><span id="moodVal"></span></div>
+        <div class="stat"><label>Энергия</label><div class="bar"><div class="bar-fill energy" id="energyBar"></div></div><span id="energyVal"></span></div>
+        <div class="stat"><label>Сообщений</label><span class="stat-val" id="familiarity"></span></div>
+        <div class="stat"><label>Длина твоих сообщений</label><span class="stat-val" id="avgLen"></span></div>
+        <div class="stat"><label>Возвращений после паузы</label><span class="stat-val" id="returns"></span></div>
+      </div>
+
+      <div class="card">
+        <h2>Адаптация</h2>
+        <p class="hint">Мира подстраивается под тебя: интересы, длину ответов, эмодзи.</p>
+        <div class="stat"><label>Подробность ответов</label><div class="bar"><div class="bar-fill style" id="verbosityBar"></div></div><span id="verbosityVal"></span></div>
+        <div class="stat"><label>Эмодзи</label><div class="bar"><div class="bar-fill style" id="emojiBar"></div></div><span id="emojiVal"></span></div>
+        <div class="stat"><label>Ирония</label><div class="bar"><div class="bar-fill style" id="sarcasmBar"></div></div><span id="sarcasmVal"></span></div>
+        <div id="interests"></div>
+        <div id="memory"></div>
+        <div id="adaptLog"></div>
+        <div class="btn-row">
+          <button id="resetAdapt" class="btn secondary">Сбросить адаптацию</button>
+          <button id="resetAll" class="btn danger">Сбросить всё</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="chat">
+      <header class="chat-header">
+        <div>
+          <h2 id="chatName"></h2>
+          <span id="aiBadge" class="badge">…</span>
+        </div>
+      </header>
+      <div class="messages" id="messages"></div>
+      <form class="composer" id="composer">
+        <input id="input" type="text" placeholder="Напиши Мире что-нибудь…" autocomplete="off" maxlength="2000">
+        <button type="submit" id="send">Отправить</button>
+      </form>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
