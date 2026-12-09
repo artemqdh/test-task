@@ -2,4 +2,3 @@
 data/state.json
 node_modules/
 .devin/
-*.txt
